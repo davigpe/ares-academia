@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ares Fitness Club - A academia mais moderna e premium para você alcançar sua melhor versão física e mental. Garanta sua aula experimental grátis.">
+    <title>Ares Fitness Club | Academia Premium & Performance</title>
+    
+    <!-- Google Fonts: Syne (para títulos com força visual) e Plus Jakarta Sans (para corpo legível e moderno) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Header / Cabeçalho -->
+    <header class="main-header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo" id="logo-link">
+                <span class="logo-symbol">▲</span> ARES <span class="logo-accent">FITNESS</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#diferenciais" class="nav-link">Instalações</a>
+                <a href="#modalidades" class="nav-link">Modalidades</a>
+                <a href="#precos" class="nav-link">Planos</a>
+                <a href="#depoimentos" class="nav-link">Depoimentos</a>
+                <a href="#contato" class="nav-link">Contato</a>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="#contato" class="btn btn-neon btn-sm" id="btn-header-cta">COMEÇAR AGORA</a>
+                <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <!-- Padrão geométrico de fundo para simular a textura de anilhas e recartilhados -->
+            <div class="bg-pattern"></div>
+            <div class="bg-gradient-overlay"></div>
+            
+            <div class="hero-content-container">
+                <div class="hero-badge animate-fade-in">
+                    <span class="badge-icon">⚡</span> ACESSO PREMIUM 24/7
+                </div>
+                
+                <h1 class="hero-title animate-slide-up">
+                    DESPERTE A SUA <br>
+                    <span class="text-neon-glow">MELHOR VERSÃO</span>
+                </h1>
+                
+                <p class="hero-description animate-slide-up-delayed">
+                    Equipamentos com aço escovado de alta resistência, treinadores de elite e um ambiente projetado para maximizar a sua performance física e mental.
+                </p>
+                
+                <div class="hero-actions animate-slide-up-delayed">
+                    <a href="#contato" class="btn btn-neon btn-lg" id="btn-hero-experimental">
+                        GARANTIR AULA GRÁTIS
+                        <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="#modalidades" class="btn btn-outline btn-lg" id="btn-hero-learn-more">CONHECER MODALIDADES</a>
+                </div>
+
+                <!-- Estatísticas Rápida / Gym Specs -->
+                <div class="hero-stats animate-fade-in-delayed">
+                    <div class="stat-item">
+                        <span class="stat-number">1.200m²</span>
+                        <span class="stat-label">Área de Treino</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">+50</span>
+                        <span class="stat-label">Equipamentos de Elite</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">24h</span>
+                        <span class="stat-label">Funcionamento</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Barra flutuante simulando um grip de barra olímpica ou peso de ferro -->
+            <div class="steel-bar-decor">
+                <div class="steel-reflection"></div>
+            </div>
+        </section>
+
+        <!-- Seção: Diferenciais / Instalações -->
+        <section class="features-section" id="diferenciais">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">POR QUE ESCOLHER A ARES?</span>
+                    <h2 class="section-title">EQUIPADA COM A FORÇA DO FERRO</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="features-grid">
+                    <!-- Card 1 -->
+                    <div class="feature-card scroll-reveal">
+                        <div class="card-glow"></div>
+                        <div class="feature-icon-wrapper">
+                            <!-- Ícone Dumbbell SVG -->
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M6.5 6.5h11a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-11a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3z"/>
+                                <path d="M2 10v4"/>
+                                <path d="M22 10v4"/>
+                                <path d="M6 6v12"/>
+                                <path d="M18 6v12"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card-title">Aço e Recartilhado de Elite</h3>
+                        <p class="feature-card-text">Nossos pesos livres utilizam recartilhado padrão olímpico de aço cromo, garantindo pegada firme e segurança anatômica para treinos intensos.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="feature-card scroll-reveal">
+                        <div class="card-glow"></div>
+                        <div class="feature-icon-wrapper">
+                            <!-- Ícone Lightning/Energy SVG -->
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card-title">Performance 24h</h3>
+                        <p class="feature-card-text">Não há limites de tempo. Treine sob a luz dos nossos painéis de alta intensidade na hora que o seu foco exigir, de dia ou de madrugada.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="feature-card scroll-reveal">
+                        <div class="card-glow"></div>
+                        <div class="feature-icon-wrapper">
+                            <!-- Ícone Heartbeat/Wellness SVG -->
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card-title">Espaço Ares Recovery</h3>
+                        <p class="feature-card-text">Fisioterapia, crioterapia de imersão e saunas integradas para acelerar a regeneração muscular e preparar você para o próximo estímulo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Modalidades e Programas -->
+        <section class="programs-section" id="modalidades">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">TREINOS SOB MEDIDA</span>
+                    <h2 class="section-title">ESCOLHA O SEU CAMINHO</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="programs-grid">
+                    <!-- Modalidade 1 -->
+                    <div class="program-card scroll-reveal">
+                        <div class="program-img-placeholder bodybuilding-bg">
+                            <div class="program-badge">FORÇA</div>
+                        </div>
+                        <div class="program-info">
+                            <h3 class="program-title">Musculação de Alta Performance</h3>
+                            <p class="program-text">Equipamentos biomecanicamente calibrados (Hammer Strength e Life Fitness) para isolar grupos musculares com máxima eficiência.</p>
+                            <ul class="program-features">
+                                <li>✓ Divisão de treino individualizada</li>
+                                <li>✓ Acompanhamento em tempo real</li>
+                                <li>✓ Avaliação física digital mensal</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Modalidade 2 -->
+                    <div class="program-card scroll-reveal">
+                        <div class="program-img-placeholder crossfit-bg">
+                            <div class="program-badge">CONDICIONAMENTO</div>
+                        </div>
+                        <div class="program-info">
+                            <h3 class="program-title">Ares WOD (CrossFit)</h3>
+                            <p class="program-text">Treinos funcionais de alta intensidade combinando levantamento de peso olímpico, ginástica e condicionamento cardiovascular.</p>
+                            <ul class="program-features">
+                                <li>✓ Coaches certificados pela CrossFit Inc.</li>
+                                <li>✓ Box com equipamentos ROGUE</li>
+                                <li>✓ Adaptação para todos os níveis</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Modalidade 3 -->
+                    <div class="program-card scroll-reveal">
+                        <div class="program-img-placeholder combat-bg">
+                            <div class="program-badge">COMBATE</div>
+                        </div>
+                        <div class="program-info">
+                            <h3 class="program-title">Boxe & Muay Thai</h3>
+                            <p class="program-text">Aulas dinâmicas de combate focadas no aprendizado técnico, agilidade, defesa pessoal e altíssimo gasto calórico.</p>
+                            <ul class="program-features">
+                                <li>✓ Sacos de pancada de alta densidade</li>
+                                <li>✓ Ringue oficial de treino</li>
+                                <li>✓ Aumento de foco e alívio de estresse</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Tabela de Preços Dinâmica -->
+        <section class="pricing-section" id="precos">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">INVESTIMENTO NA SUA SAÚDE</span>
+                    <h2 class="section-title">PLANOS SEM LETRAS MIÚDAS</h2>
+                    <div class="title-line"></div>
+                    
+                    <!-- Toggle Switch -->
+                    <div class="pricing-toggle-container">
+                        <span class="toggle-label active" id="label-monthly">Mensal</span>
+                        <button class="pricing-toggle-btn" id="pricing-toggle" aria-label="Alternar período de pagamento">
+                            <span class="toggle-circle"></span>
+                        </button>
+                        <span class="toggle-label" id="label-annual">Anual <span class="discount-badge">Salvar 20%</span></span>
+                    </div>
+                </div>
+                
+                <div class="pricing-grid">
+                    <!-- Plano 1: Ares Light -->
+                    <div class="pricing-card scroll-reveal">
+                        <div class="pricing-card-header">
+                            <h3 class="plan-name">Ares Light</h3>
+                            <p class="plan-desc">Essencial para manter a rotina ativa</p>
+                            <div class="plan-price">
+                                <span class="currency">R$</span>
+                                <span class="price-value" id="price-light">119</span>
+                                <span class="period">/mês</span>
+                            </div>
+                        </div>
+                        <div class="pricing-card-body">
+                            <ul class="plan-benefits">
+                                <li><span>✓</span> Acesso livre à área de musculação</li>
+                                <li><span>✓</span> Vestiário completo e duchas</li>
+                                <li><span>✓</span> Avaliação física semestral</li>
+                                <li class="disabled"><span>✕</span> Acesso às aulas coletivas e lutas</li>
+                                <li class="disabled"><span>✕</span> Acesso à área Ares Recovery</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-card-footer">
+                            <a href="#contato" class="btn btn-outline btn-full btn-select-plan" data-plan="Ares Light">Selecionar Plano</a>
+                        </div>
+                    </div>
+
+                    <!-- Plano 2: Ares VIP (Recomendado) -->
+                    <div class="pricing-card recommended scroll-reveal">
+                        <div class="popular-tag">MAIS POPULAR</div>
+                        <div class="pricing-card-header">
+                            <h3 class="plan-name">Ares VIP</h3>
+                            <p class="plan-desc">O melhor custo-benefício de performance</p>
+                            <div class="plan-price">
+                                <span class="currency">R$</span>
+                                <span class="price-value" id="price-vip">179</span>
+                                <span class="period">/mês</span>
+                            </div>
+                        </div>
+                        <div class="pricing-card-body">
+                            <ul class="plan-benefits">
+                                <li><span>✓</span> Acesso total à área de musculação 24/7</li>
+                                <li><span>✓</span> Acesso livre a todas as aulas coletivas (CrossFit, Boxe, Yoga)</li>
+                                <li><span>✓</span> Avaliação física digital mensal</li>
+                                <li><span>✓</span> 3 sessões de Recovery inclusas por mês</li>
+                                <li><span>✓</span> Acesso a qualquer unidade Ares</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-card-footer">
+                            <a href="#contato" class="btn btn-neon btn-full btn-select-plan" data-plan="Ares VIP">Escolher Plano VIP</a>
+                        </div>
+                    </div>
+
+                    <!-- Plano 3: Ares Ultimate -->
+                    <div class="pricing-card scroll-reveal">
+                        <div class="pricing-card-header">
+                            <h3 class="plan-name">Ares Ultimate</h3>
+                            <p class="plan-desc">Experiência atlética sem concessões</p>
+                            <div class="plan-price">
+                                <span class="currency">R$</span>
+                                <span class="price-value" id="price-ultimate">299</span>
+                                <span class="period">/mês</span>
+                            </div>
+                        </div>
+                        <div class="pricing-card-body">
+                            <ul class="plan-benefits">
+                                <li><span>✓</span> Acesso total e irrestrito 24/7</li>
+                                <li><span>✓</span> Acesso livre a todas as aulas e lutas</li>
+                                <li><span>✓</span> Avaliação e Bioimpedância semanal</li>
+                                <li><span>✓</span> Acesso ilimitado ao Ares Recovery (Sauna + Banheira de Gelo)</li>
+                                <li><span>✓</span> Acesso prioritário a eventos e workshops</li>
+                                <li><span>✓</span> 1 exame físico anual detalhado</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-card-footer">
+                            <a href="#contato" class="btn btn-outline btn-full btn-select-plan" data-plan="Ares Ultimate">Assinar Ultimate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Depoimentos (Carrossel Interativo) -->
+        <section class="testimonials-section" id="depoimentos">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">RESULTADOS REAIS</span>
+                    <h2 class="section-title">HISTÓRIAS DE SUPERAÇÃO</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="testimonials-carousel-wrapper">
+                    <!-- Slider Container -->
+                    <div class="testimonials-slider" id="testimonials-slider">
+                        <!-- Depoimento 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">“</div>
+                                <p class="testimonial-text">
+                                    "A Ares mudou completamente meu conceito de academia. Os equipamentos de musculação são absurdamente robustos e o ambiente escuro com luzes de neon traz uma energia única para puxar ferro. Em 6 meses, ganhei 8kg de massa magra!"
+                                </p>
+                                <div class="testimonial-user">
+                                    <div class="avatar-placeholder user-1-img"></div>
+                                    <div class="user-info">
+                                        <h4 class="user-name">Rodrigo M.</h4>
+                                        <span class="user-role">Foco em Hipertrofia (Membro há 1 ano)</span>
+                                    </div>
+                                    <div class="stars">★★★★★</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Depoimento 2 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">“</div>
+                                <p class="testimonial-text">
+                                    "O box de CrossFit é sensacional, Coaches muito técnicos e focados na postura. Sinto-me super segura e já perdi 12kg com o WOD deles. O espaço Recovery pós-treino com a banheira de gelo é indispensável."
+                                </p>
+                                <div class="testimonial-user">
+                                    <div class="avatar-placeholder user-2-img"></div>
+                                    <div class="user-info">
+                                        <h4 class="user-name">Mariana S.</h4>
+                                        <span class="user-role">Praticante de CrossFit (Membro há 8 meses)</span>
+                                    </div>
+                                    <div class="stars">★★★★★</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Depoimento 3 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">“</div>
+                                <p class="testimonial-text">
+                                    "Por causa do meu trabalho, só consigo treinar às 23h. A Ares funcionar 24h com a mesma qualidade e segurança de dia salvou minha rotina. O atendimento e os instrutores são impecáveis mesmo na madrugada."
+                                </p>
+                                <div class="testimonial-user">
+                                    <div class="avatar-placeholder user-3-img"></div>
+                                    <div class="user-info">
+                                        <h4 class="user-name">Felipe K.</h4>
+                                        <span class="user-role">Membro Ares Ultimate (Membro há 1.5 ano)</span>
+                                    </div>
+                                    <div class="stars">★★★★★</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Controls -->
+                    <div class="carousel-controls">
+                        <button class="carousel-control-btn prev" id="carousel-prev" aria-label="Depoimento Anterior">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                        </button>
+                        
+                        <div class="carousel-dots" id="carousel-dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                        
+                        <button class="carousel-control-btn next" id="carousel-next" aria-label="Próximo Depoimento">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Formulário de Captação (Leads) -->
+        <section class="contact-section" id="contato">
+            <div class="section-container">
+                <div class="contact-grid">
+                    
+                    <!-- Informações de Contato -->
+                    <div class="contact-info-panel scroll-reveal">
+                        <span class="panel-subtitle">PRONTO PARA EVOLUIR?</span>
+                        <h2 class="panel-title">AGENDE SUA AULA GRATUITA</h2>
+                        <p class="panel-desc">
+                            Preencha o formulário para receber um voucher de passe livre de 1 dia na Ares. Experimente nossos pesos, aulas e o espaço Recovery gratuitamente.
+                        </p>
+                        
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                        <circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Localização</h4>
+                                    <p>Av. do Aço, 2026 - Parque Industrial, São Paulo - SP</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                    </svg>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Telefone e WhatsApp</h4>
+                                    <p>(11) 99999-2026</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <polyline points="12 6 12 12 16 14"/>
+                                    </svg>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Horário de Funcionamento</h4>
+                                    <p>Segunda a Domingo: 24 Horas</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulário Interativo -->
+                    <div class="contact-form-wrapper scroll-reveal">
+                        <form id="lead-form" class="lead-form" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Qual é o seu nome?</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="Ex: João Silva" required>
+                                <span class="error-msg" id="error-name">Por favor, insira o seu nome.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">E-mail para receber o voucher</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="Ex: joao@exemplo.com" required>
+                                <span class="error-msg" id="error-email">Por favor, insira um e-mail válido.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Seu WhatsApp</label>
+                                <input type="tel" id="phone" name="phone" class="form-input" placeholder="Ex: (11) 99999-9999" required>
+                                <span class="error-msg" id="error-phone">Por favor, insira seu telefone/WhatsApp.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="goal" class="form-label">Qual é o seu objetivo de treino?</label>
+                                <select id="goal" name="goal" class="form-select" required>
+                                    <option value="" disabled selected>Selecione um objetivo</option>
+                                    <option value="hypertrophy">Hipertrofia e Ganho de Massa</option>
+                                    <option value="weightloss">Emagrecimento e Definição</option>
+                                    <option value="conditioning">Condicionamento Físico Geral</option>
+                                    <option value="health">Saúde e Qualidade de Vida</option>
+                                </select>
+                                <span class="error-msg" id="error-goal">Por favor, selecione um objetivo de treino.</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="selected-plan-field" class="form-label">Plano de Interesse (Opcional)</label>
+                                <select id="selected-plan-field" name="selected-plan-field" class="form-select">
+                                    <option value="none">Apenas aula experimental gratuita</option>
+                                    <option value="Ares Light">Plano Ares Light</option>
+                                    <option value="Ares VIP">Plano Ares VIP (Mais Popular)</option>
+                                    <option value="Ares Ultimate">Plano Ares Ultimate</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="btn btn-neon btn-full btn-submit" id="btn-submit-form">
+                                <span class="btn-text">GERAR MEU VOUCHER GRÁTIS</span>
+                                <span class="spinner" id="form-spinner"></span>
+                            </button>
+                        </form>
+                        
+                        <!-- Modal / Mensagem de Sucesso (Inline) -->
+                        <div class="success-card" id="success-card">
+                            <div class="success-icon-circle">✓</div>
+                            <h3>Inscrição Confirmada!</h3>
+                            <p>O seu voucher de 1 dia grátis foi enviado para o seu e-mail e nosso consultor entrará em contato via WhatsApp nas próximas horas.</p>
+                            <button class="btn btn-outline btn-sm" id="btn-reset-form">Fazer Novo Cadastro</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Mapa de Localização Integrado -->
+        <section class="map-section">
+            <div class="map-container">
+                <!-- Mapa Dinâmico com filtro cinza para combinar com a identidade visual -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.075426915159!2d-46.65342632378873!3d-23.565734361864197!2m3!1f0!2f0!3f0!3m2!1i1024!2i718!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Localização da Academia Ares Fitness"
+                    class="embedded-map">
+                </iframe>
+                <div class="map-card-address">
+                    <h3>Ares Fitness Club</h3>
+                    <p>Av. Paulista, 2026 (Próximo ao Metrô Consolação)</p>
+                    <p>Bela Vista, São Paulo - SP, 01310-200</p>
+                    <a href="https://maps.google.com" target="_blank" rel="noopener" class="map-link">ABRIR NO GOOGLE MAPS →</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer / Rodapé -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-branding">
+                <a href="#" class="footer-logo">
+                    <span class="logo-symbol">▲</span> ARES <span class="logo-accent">FITNESS</span>
+                </a>
+                <p>O ambiente definitivo para quem leva performance a sério. Sem desculpas, apenas força e consistência.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links-group">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="#diferenciais">Nossa Estrutura</a></li>
+                    <li><a href="#modalidades">Modalidades de Treino</a></li>
+                    <li><a href="#precos">Tabela de Preços</a></li>
+                    <li><a href="#depoimentos">Histórias de Sucesso</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-group">
+                <h3>Contato Rápido</h3>
+                <ul>
+                    <li>WhatsApp: (11) 99999-2026</li>
+                    <li>E-mail: contato@aresfitness.com.br</li>
+                    <li>Local: Av. Paulista, 2026 - SP</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ares Fitness Club. Todos os direitos reservados. Projeto Acadêmico.</p>
+        </div>
+    </footer>
+
+    <!-- JS Principal -->
+    <script src="index.js"></script>
+</body>
+</html>
